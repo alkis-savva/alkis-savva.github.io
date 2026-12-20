@@ -38,35 +38,36 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="top">
-    <nav class="top-nav" aria-label="Sections">
+  <div class="layout">
+  <aside class="profile" aria-label="Profile">
+    <img class="portrait" src="img/alkiviades-savva.jpg" width="400" height="400" alt="Alkiviades Savva" />
+    <h1 id="name">Alkiviades Savva</h1>
+    <p class="roles"><span>Project Manager</span><span>Scrum Master</span><span>Product Owner</span></p>
+    <p class="place">Limassol, Cyprus</p>
+    <div class="actions">
+      <a class="button primary" href="Alkiviades-Savva-CV.pdf" download>Download CV</a>
+      <a class="button" href="https://www.linkedin.com/in/alkiviadessavva" rel="noopener">LinkedIn</a>
+      <a class="button" href="mailto:alkiviadissavva@gmail.com">Email</a>
+    </div>
+    <nav class="side-nav" aria-label="Sections">
+      <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#certifications">Certifications</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#education">Education</a>
     </nav>
-  </header>
+  </aside>
 
   <main id="main">
-    <section class="intro" aria-labelledby="name">
-      <img class="portrait" src="img/alkiviades-savva.jpg" width="400" height="400" alt="Alkiviades Savva" />
-      <div class="intro-text">
-        <h1 id="name">Alkiviades Savva</h1>
-        <p class="roles">Project Manager, Scrum Master and Product Owner</p>
-        <p class="place">Limassol, Cyprus</p>
-        <p class="lead">
-          I lead cross-functional software teams with Scrum: planning and running sprints,
-          removing blockers, and keeping what the business needs and what the team builds in step.
-          Computer Science graduate, PSM&nbsp;I and PSPO&nbsp;I certified, with over 3 years
-          in project and product roles.
-        </p>
-        <div class="actions">
-          <a class="button primary" href="Alkiviades-Savva-CV.pdf" download>Download CV</a>
-          <a class="button" href="https://www.linkedin.com/in/alkiviadessavva" rel="noopener">LinkedIn</a>
-          <a class="button" href="mailto:alkiviadissavva@gmail.com">Email</a>
-        </div>
-      </div>
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p class="lead">
+        I lead cross-functional software teams with Scrum: planning and running sprints,
+        removing blockers, and keeping what the business needs and what the team builds in step.
+        Computer Science graduate, PSM&nbsp;I and PSPO&nbsp;I certified, with over 3 years
+        in project and product roles.
+      </p>
     </section>
 
     <section id="experience" aria-labelledby="experience-title">
@@ -109,7 +110,7 @@
         <details class="role" open>
           <summary>
             <span class="role-title">Project Manager / Scrum Master</span>
-            <span class="role-meta">Woodlaine Digital Solutions, Limassol<br />April 2025 to present</span>
+            <span class="role-meta">Woodlaine Digital Solutions, Limassol<span class="sr">, </span><span class="sep" aria-hidden="true"></span>April 2025 to present</span>
           </summary>
           <ul>
             <li>Facilitated core Agile ceremonies, including Daily Standups, Sprint Planning, Sprint Reviews and Retrospectives, keeping cross-functional development teams aligned and high-performing.</li>
@@ -125,7 +126,7 @@
         <details class="role">
           <summary>
             <span class="role-title">Product Owner</span>
-            <span class="role-meta">Woodlaine Digital Solutions, Limassol<br />October 2023 to April 2025</span>
+            <span class="role-meta">Woodlaine Digital Solutions, Limassol<span class="sr">, </span><span class="sep" aria-hidden="true"></span>October 2023 to April 2025</span>
           </summary>
           <ul>
             <li>Led end-to-end product delivery in fast-paced Agile environments, translating business goals into actionable backlogs and user stories.</li>
@@ -138,7 +139,7 @@
         <details class="role">
           <summary>
             <span class="role-title">Project Manager</span>
-            <span class="role-meta">IronFX, Limassol<br />July 2022 to October 2023</span>
+            <span class="role-meta">IronFX, Limassol<span class="sr">, </span><span class="sep" aria-hidden="true"></span>July 2022 to October 2023</span>
           </summary>
           <ul>
             <li>Set deadlines and action items for every project team member.</li>
@@ -153,7 +154,7 @@
         <details class="role">
           <summary>
             <span class="role-title">Senior Quality Assurance Engineer</span>
-            <span class="role-meta">IronFX, Limassol<br />February 2022 to July 2022</span>
+            <span class="role-meta">IronFX, Limassol<span class="sr">, </span><span class="sep" aria-hidden="true"></span>February 2022 to July 2022</span>
           </summary>
           <ul>
             <li>Performed quality checks before new releases went live, including regression testing and release testing.</li>
@@ -169,7 +170,7 @@
         <details class="role">
           <summary>
             <span class="role-title">Content Moderator</span>
-            <span class="role-meta">Aylo, Nicosia<br />November 2018 to February 2022</span>
+            <span class="role-meta">Aylo, Nicosia<span class="sr">, </span><span class="sep" aria-hidden="true"></span>November 2018 to February 2022</span>
           </summary>
           <ul>
             <li>Maintained platform compliance by moderating video, image and text content against defined guidelines, standards and processes.</li>
@@ -196,8 +197,8 @@
           <span class="cert-issuer">Scrum.org</span>
         </div>
       </div>
-      <h3>Certificates of completion</h3>
-      <ul class="plain-list">
+      <h3 class="sub">Certificates of completion</h3>
+      <ul class="tags">
         <li>Claude 101</li>
         <li>Claude Platform 101</li>
         <li>Introduction to Claude Cowork</li>
@@ -207,36 +208,36 @@
 
     <section id="skills" aria-labelledby="skills-title">
       <h2 id="skills-title">Skills</h2>
-      <dl class="skills">
-        <div>
-          <dt>Agile and Scrum</dt>
-          <dd>Sprint Planning, Daily Standups, Sprint Reviews, Retrospectives, Backlog Refinement</dd>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Agile and Scrum</h3>
+          <ul class="tags"><li>Sprint Planning</li><li>Daily Standups</li><li>Sprint Reviews</li><li>Retrospectives</li><li>Backlog Refinement</li></ul>
         </div>
-        <div>
-          <dt>Project management</dt>
-          <dd>Roadmap planning, scope management, resource allocation, risk mitigation, timeline control, status reporting</dd>
+        <div class="skill-group">
+          <h3>Project management</h3>
+          <ul class="tags"><li>Roadmap planning</li><li>Scope management</li><li>Resource allocation</li><li>Risk mitigation</li><li>Timeline control</li><li>Status reporting</li></ul>
         </div>
-        <div>
-          <dt>Product ownership</dt>
-          <dd>Product Backlog management, user stories, feature prioritization, stakeholder management</dd>
+        <div class="skill-group">
+          <h3>Product ownership</h3>
+          <ul class="tags"><li>Product Backlog management</li><li>User stories</li><li>Feature prioritization</li><li>Stakeholder management</li></ul>
         </div>
-        <div>
-          <dt>Jira</dt>
-          <dd>Administration, custom workflows, automation, dashboards and reporting</dd>
+        <div class="skill-group">
+          <h3>Jira</h3>
+          <ul class="tags"><li>Administration</li><li>Custom workflows</li><li>Automation</li><li>Dashboards and reporting</li></ul>
         </div>
-        <div>
-          <dt>Delivery metrics</dt>
-          <dd>Sprint velocity, capacity planning, estimation accuracy, Increment reporting</dd>
+        <div class="skill-group">
+          <h3>Delivery metrics</h3>
+          <ul class="tags"><li>Sprint velocity</li><li>Capacity planning</li><li>Estimation accuracy</li><li>Increment reporting</li></ul>
         </div>
-        <div>
-          <dt>Quality assurance</dt>
-          <dd>Regression testing, release testing, bug reporting, client portal testing</dd>
+        <div class="skill-group">
+          <h3>Quality assurance</h3>
+          <ul class="tags"><li>Regression testing</li><li>Release testing</li><li>Bug reporting</li><li>Client portal testing</li></ul>
         </div>
-        <div>
-          <dt>Also</dt>
-          <dd>Artificial intelligence, online moderation, cross-functional team leadership, continuous improvement</dd>
+        <div class="skill-group">
+          <h3>Also</h3>
+          <ul class="tags"><li>Artificial intelligence</li><li>Online moderation</li><li>Cross-functional team leadership</li><li>Continuous improvement</li></ul>
         </div>
-      </dl>
+      </div>
     </section>
 
     <section id="projects" aria-labelledby="projects-title">
@@ -263,11 +264,11 @@
         European University Cyprus, 2016 to 2020
       </p>
     </section>
-  </main>
-
-  <footer class="bottom">
+    <footer class="bottom">
     <p>Alkiviades Savva, Limassol, Cyprus</p>
     <p><a href="https://www.linkedin.com/in/alkiviadessavva" rel="noopener">LinkedIn</a> <a href="mailto:alkiviadissavva@gmail.com">alkiviadissavva@gmail.com</a></p>
-  </footer>
+    </footer>
+  </main>
+  </div>
 </body>
 </html>
