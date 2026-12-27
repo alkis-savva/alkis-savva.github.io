@@ -8,7 +8,7 @@ GitHub Pages serves the files as they are (Settings → Pages → Deploy from a 
 - `index.html`: the content
 - `styles.css`: the design (one dark blue theme)
 - `img/alkiviades-savva.jpg`: photo
-- `img/cy-tax-helper.webp`: project picture (1200 x 675)
+- `img/panora.jpg`, `img/cy-tax-helper.webp`: project pictures (1200 x 675)
 - `Alkiviades-Savva-CV.pdf`: the CV behind the "Download CV" button
 
 To add a project, copy an `<article class="project">` block in `index.html` and change its text, link and picture.

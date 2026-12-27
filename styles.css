@@ -450,6 +450,11 @@ h3.sub { margin-top: 1.25rem; color: var(--muted); font-weight: 600; font-size: 
   transition: background-color var(--ease), color var(--ease);
 }
 .project-link:hover { background: var(--coral-text); color: var(--on-coral); }
+/* A project with a download: the filled button first, then a plain one */
+.project-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: auto; }
+.project-link.is-main { background: var(--coral); border-color: var(--coral); color: var(--on-coral); }
+.project-link.is-main:hover { background: var(--ink); border-color: var(--ink); }
+.project p.project-note { font-size: 0.85rem; opacity: 0.85; }
 .project-shot {
   order: -1;
   display: block;
