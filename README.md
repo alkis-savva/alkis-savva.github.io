@@ -1,6 +1,6 @@
 # Alkiviades Savva
 
-Personal page: https://alkouras.github.io/
+Personal page: https://alkis-savva.github.io/
 
 Plain HTML and CSS, with one small script for the menu, no build step and nothing loaded from other websites.
 GitHub Pages serves the files as they are (Settings → Pages → Deploy from a branch → main, / (root)).
