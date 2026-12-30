@@ -580,3 +580,9 @@ h3.sub { margin-top: 1.25rem; color: var(--muted); font-weight: 600; font-size: 
   .roadmap { background: none; border: 1px solid #ccc; }
   a { color: inherit; }
 }
+.project-shot.capture-art {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #112741, #156884);
+}
+.capture-art img { filter: drop-shadow(0 8px 12px #001a3266); }
